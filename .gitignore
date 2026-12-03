@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.buildozer/
+bin/
+*.apk
+*.aab
+.DS_Store
